@@ -4,7 +4,7 @@ I lead a team focused on retention. We decide who to reach, when to send a messa
 
 ### On my desk
 
-![SQL, ClickHouse, Python, pandas, HTML and CSS](./stack.svg)
+`🟢 SQL` `🟡 ClickHouse` `🔵 Python` `🟣 pandas` `🟠 HTML` `🔷 CSS`
 
 I’m building a small campaign report from scratch. The plan is to calculate click rates in ClickHouse, check the numbers in Python and turn the results into a responsive email.
 
