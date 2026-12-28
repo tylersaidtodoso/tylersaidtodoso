@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" role="img" aria-label="Ilya, Retention and analytics">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#101b2a"/><stop offset="1" stop-color="#0a3037"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#9ffbe1" opacity=".25"/></pattern>
+ <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#55eed5" stop-opacity=".24"/><stop offset="1" stop-color="#55eed5" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="960" height="210" rx="16" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M432 12h504v180H432z"/>
+<text x="42" y="100" fill="#f5f9ff" font-family="system-ui,sans-serif" font-size="70" font-weight="700" letter-spacing="-3">Ilya</text>
+<path stroke="#64ebce" stroke-width="6" d="M204 102h38"/>
+<text x="46" y="157" fill="#90f2dd" font-family="monospace" font-size="22" letter-spacing="2">RETENTION / ANALYTICS</text>
+<path d="M468 156L564 108L636 132L732 60L804 84L900 36V200H468Z" fill="url(#fade)"/>
+<g stroke="#68eed3" stroke-width="3" fill="#0d2631">
+<path d="M468 156L564 108L636 132L732 60L804 84L900 36" fill="none"/>
+<circle cx="468" cy="156" r="6"/><circle cx="564" cy="108" r="6"/><circle cx="636" cy="132" r="6"/><circle cx="732" cy="60" r="6"/><circle cx="804" cy="84" r="6"/><circle cx="900" cy="36" r="21" fill="#68eed3"/>
+<g fill="#0a3037" stroke="none"><circle cx="892" cy="32" r="3.2"/><circle cx="901" cy="27" r="3.2"/><circle cx="904" cy="39" r="3.6"/></g>
+</g></svg>
